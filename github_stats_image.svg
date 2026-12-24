@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ahmed Saed ElBaz's GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 143, Total Commits  : 143, Total PRs: 1309, Total Issues: 157, Contributed to: 31</desc>
+        <desc id="descId">Total Stars Earned: 143, Total Commits  : 143, Total PRs: 1335, Total Issues: 158, Contributed to: 32</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -66,7 +66,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 27.956124341234847;
+        stroke-dashoffset: 27.374067331549572;
       }
     }
   
@@ -174,7 +174,7 @@
         x="175" 
         y="12.5" 
         data-testid="commits"
-      >14.9k</text>
+      >15k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -204,7 +204,7 @@
         x="175" 
         y="12.5" 
         data-testid="issues"
-      >157</text>
+      >158</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -219,7 +219,7 @@
         x="175" 
         y="12.5" 
         data-testid="contribs"
-      >31</text>
+      >32</text>
     </g>
   </g>
     </svg> 
